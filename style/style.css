@@ -1,0 +1,135 @@
+/* MARGENES Y PADDING */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+:root {
+    --font-primary: 'Anton', sans-serif;
+    --font-secondary: 'Lora', serif;
+    --text-color: #1E2C20;
+    --background-color: #F9D313;
+    --accent-color: #D71920;
+    --background-soft: #FFF5C8;
+}
+
+
+/* ESTILOS GENERALES */
+body {
+    background-color:  #F9D313;
+    
+}
+
+
+p {font-size: 1rem;}
+a {font-size: 1rem;} 
+
+
+ ul {list-style: none;}
+   a {text-decoration: none;}*
+
+p, span, a, li {
+    font-family: var(--font-secondary);
+    color: var (--text-color);
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+    margin:10px auto;
+    padding: 10px 10px 10px 10px;
+    font-size: 3rem;
+    font-family: var(--font-primary);
+    color: var(--text-color);
+    background-color: var(--background-soft);
+   
+    BORDER: 2px solid var(--accent-color);
+    border-radius: 10px;
+    width: fit-content;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.highlight {
+    color: var(--accent-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ENCABEZADO */
+
+header {
+    display: flex;
+    align-items: flex-start;  
+    justify-content: space-between;
+}
+
+.menu-carlitos {
+    flex: 1;                  
+    display: flex;
+    margin-top: 80px;
+    justify-content: center;   
+}
+
+.menu-carlitos ul {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-link {
+    display: inline-block;
+    justify-content: center;
+    font-family: var(--font-secondary);
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 1.2rem;
+    border: 2px solid var(--accent-color);
+    border-radius: 10px;
+    padding: 5px 8px;
+    background-color: var(--background-soft);
+
+}
+
+.encabezados-pag {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+
+}
+
+/*main*/
+.paquete.yerba {
+    display: flex;
+    width: 45%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid var(--accent-color);
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+.logos-redes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* imágenes */
+.logo {
+    width: 180px;
+    height: auto;
+}
+main img {
+    width: 45%;
+    height: auto;
+}
+.rrss {
+    width: 50px;
+    height: auto;
+}
